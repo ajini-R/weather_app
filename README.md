@@ -1,7 +1,6 @@
 # Weather App
 
-A simple Flutter app to learn Dart: type a city, see the current weather
-(from the OpenWeather API).
+
 
 ## Structure
 ```
@@ -23,6 +22,4 @@ flutter pub get
 flutter run -d chrome
 ```
 
-## API key
-Copy `lib/config/api_key.example.dart` to `lib/config/api_key.dart`
-and paste your OpenWeather key there. That file is never committed.
+
